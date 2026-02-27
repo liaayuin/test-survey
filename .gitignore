@@ -10,12 +10,12 @@ media/
 
 # OS/IDE junk
 .DS_Store
-.vscode/
 .idea/
 venv/
 env/
 ENV/
 
 # Production
-.env
 requirements.txt.bak
+config.bat
+node_modules
